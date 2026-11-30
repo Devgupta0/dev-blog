@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[How I Tamed the Async/Await Hell: Mastering Concurrency with Promise.all]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-11-30</pubDate>
+  <description><![CDATA[I share the painful moments that taught me to wrangle async/await, the patterns that saved my codebase, and a handful of practical snippets you can copy‑paste today.]]></description>
+</item><item>
   <title><![CDATA[Why Docker Multi‑Stage Builds Saved Me Hours of Debugging]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/how-i-replaced-apache-kafka-with-amazon-.html</guid>
   <pubDate>2026-08-16</pubDate>
   <description><![CDATA[Learn how to replace Apache Kafka with Amazon Kinesis, a fully managed service that can improve your realtime analytics pipeline performance. I'll share my personal experience, including the challenges I faced and the solutions I implemented. By the end of this post, you'll have a clear understanding of how to make the switch and improve your pipeline's performance by up to 30%.]]></description>
-</item><item>
-  <title><![CDATA[Migrating our Legacy Monolith to a Service Mesh with Istio and Envoy: A Year of Trials and Tribulations]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/migrating-our-legacy-monolith-to-a-servi.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/migrating-our-legacy-monolith-to-a-servi.html</guid>
-  <pubDate>2026-08-15</pubDate>
-  <description><![CDATA[In this post, I'll share my experience of migrating our legacy monolith to a service mesh using Istio and Envoy, including the challenges we faced and the lessons we learned. You'll learn how to configure Istio and Envoy, and how to troubleshoot common issues. By the end of this post, you'll have a good understanding of how to migrate your own legacy monolith to a service mesh.]]></description>
 </item>
 </channel>
 </rss>
