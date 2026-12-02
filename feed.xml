@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-02</pubDate>
+  <description><![CDATA[I’m happy to help craft a technical dev blog post, but I need a bit more information to make it relevant for you. Could you let me know the specific topic or technology you’d like the post to cover (e]]></description>
+</item><item>
   <title><![CDATA[How I Tamed the Async/Await Hell: Mastering Concurrency with Promise.all]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-12</pubDate>
   <description><![CDATA[In this post I walk through the quirks of empty strings in JavaScript, share a real‑world bug I chased, and give you a checklist for safe string handling.]]></description>
-</item><item>
-  <title><![CDATA[How I Replaced Apache Kafka with Amazon Kinesis to Improve Our Realtime Analytics Pipeline Performance by 30%]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/how-i-replaced-apache-kafka-with-amazon-.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/how-i-replaced-apache-kafka-with-amazon-.html</guid>
-  <pubDate>2026-08-16</pubDate>
-  <description><![CDATA[Learn how to replace Apache Kafka with Amazon Kinesis, a fully managed service that can improve your realtime analytics pipeline performance. I'll share my personal experience, including the challenges I faced and the solutions I implemented. By the end of this post, you'll have a clear understanding of how to make the switch and improve your pipeline's performance by up to 30%.]]></description>
 </item>
 </channel>
 </rss>
