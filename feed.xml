@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[How I Finally Stopped My Node.js Service from Eating All the RAM]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-05</pubDate>
+  <description><![CDATA[I’ll walk you through the exact steps I took to track down a memory leak in a Node.js service, from the first warning signs to the final fix, with real code and tooling tips.]]></description>
+</item><item>
   <title><![CDATA[How I Tamed Memory Leaks in a Node.js Service and What You Can Learn]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-15</pubDate>
   <description><![CDATA[In this post I walk through a real‑world memory‑leak incident in a Node.js service, share the tools I used to track it down, and show the refactor that finally stopped the heap from ballooning.]]></description>
-</item><item>
-  <title><![CDATA[Why Empty Strings Are Sneaky Bugs and How to Tame Them in JavaScript]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-14</pubDate>
-  <description><![CDATA[I’ll walk through a real‑world scenario where an empty string broke a feature, show you diagnostic tricks, and share a robust pattern for handling empty strings in JavaScript.]]></description>
 </item>
 </channel>
 </rss>
