@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-06</pubDate>
+  <description><![CDATA[In this post I walk through the steps I took to discover a hidden memory leak in a Node.js service, the tools I used, and the exact code tweaks that finally stopped the ballooning RAM usage.]]></description>
+</item><item>
   <title><![CDATA[How I Finally Stopped My Node.js Service from Eating All the RAM]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-16</pubDate>
   <description><![CDATA[I’m happy to draft the blog post for you, but I need a little more detail to make sure it hits the mark. Could you let me know the specific topic or technology you’d like the post to cover (e.g., “opt]]></description>
-</item><item>
-  <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-15</pubDate>
-  <description><![CDATA[In this post I walk through a real‑world memory‑leak incident in a Node.js service, share the tools I used to track it down, and show the refactor that finally stopped the heap from ballooning.]]></description>
 </item>
 </channel>
 </rss>
