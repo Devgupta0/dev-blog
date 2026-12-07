@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why Async/Await Still Trips Me Up (and How I Fixed It)]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-07</pubDate>
+  <description><![CDATA[Learn how a tiny mistake in async/await logic caused a cascade of bugs, see the debugging process I used, and walk away with a reliable pattern for handling async code.]]></description>
+</item><item>
   <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-17</pubDate>
   <description><![CDATA[I walked through a real production nightmare where a simple API started hogging memory. In this post I share the steps I took to reproduce the leak, the tools that helped me pinpoint it, and the code changes that finally fixed it.]]></description>
-</item><item>
-  <title><![CDATA[]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-16</pubDate>
-  <description><![CDATA[I’m happy to draft the blog post for you, but I need a little more detail to make sure it hits the mark. Could you let me know the specific topic or technology you’d like the post to cover (e.g., “opt]]></description>
 </item>
 </channel>
 </rss>
