@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Taming a Memory Leak in a Node.js Microservice]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-08</pubDate>
+  <description><![CDATA[I share the step‑by‑step process I used to discover a hidden memory leak in a Node.js service, the tools that saved me hours, and the code changes that finally stabilized the app.]]></description>
+</item><item>
   <title><![CDATA[Why Async/Await Still Trips Me Up (and How I Fixed It)]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-18</pubDate>
   <description><![CDATA[I’m happy to craft a technical dev blog post for you, but I’ll need a bit more direction on the topic you’d like covered. Could you let me know the specific subject (e.g., “optimizing React render per]]></description>
-</item><item>
-  <title><![CDATA[How I Finally Stopped My Node.js App from Eating All My RAM]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-17</pubDate>
-  <description><![CDATA[I walked through a real production nightmare where a simple API started hogging memory. In this post I share the steps I took to reproduce the leak, the tools that helped me pinpoint it, and the code changes that finally fixed it.]]></description>
 </item>
 </channel>
 </rss>
