@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why My JavaScript App Hit “Maximum Call Stack Size Exceeded” – and How I Fixed It]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-09</pubDate>
+  <description><![CDATA[In this post I walk through a real incident where my Node.js service crashed with a stack overflow. I explain the root causes, show how to reproduce the bug, and share a clean refactor that eliminates the error for good.]]></description>
+</item><item>
   <title><![CDATA[Taming a Memory Leak in a Node.js Microservice]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-19</pubDate>
   <description><![CDATA[In this post I walk through the steps I took to discover a hidden memory leak in a Node.js service, the tools I used, and the code changes that finally sealed the leak.]]></description>
-</item><item>
-  <title><![CDATA[]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-18</pubDate>
-  <description><![CDATA[I’m happy to craft a technical dev blog post for you, but I’ll need a bit more direction on the topic you’d like covered. Could you let me know the specific subject (e.g., “optimizing React render per]]></description>
 </item>
 </channel>
 </rss>
