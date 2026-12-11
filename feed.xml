@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-11</pubDate>
+  <description><![CDATA[I’m happy to help craft a technical dev blog post, but I need a bit more detail about the subject you’d like it to cover. Could you let me know the specific topic or technology you have in mind (e.g.,]]></description>
+</item><item>
   <title><![CDATA[Why My JavaScript App Hit “Maximum Call Stack Size Exceeded” – and How I Fixed It]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-20</pubDate>
   <description><![CDATA[I walked through a nightmare debugging session caused by uncaught promise rejections. In this post I break down what went wrong, show a clean error‑handling pattern, and share tips to keep your async code sane.]]></description>
-</item><item>
-  <title><![CDATA[How I Stopped a Silent Memory Leak in a Node.js Service]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-19</pubDate>
-  <description><![CDATA[In this post I walk through the steps I took to discover a hidden memory leak in a Node.js service, the tools I used, and the code changes that finally sealed the leak.]]></description>
 </item>
 </channel>
 </rss>
