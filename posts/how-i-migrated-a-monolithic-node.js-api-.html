@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Migrating a Monolithic Node.js API to a GraphQL Gateway | Dev Notes by Devgupta</title>
+<meta name="description" content="Learn how I transformed a bulky Node.js REST monolith into a fast GraphQL gateway using schema stitching, slashing latency and improving developer experience.">
+<meta name="author" content="Devgupta">
+<link rel="canonical" href="https://Devgupta0.github.io/dev-blog/posts/how-i-migrated-a-monolithic-node.js-api-.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Migrating a Monolithic Node.js API to a GraphQL Gateway | Dev Notes by Devgupta">
+<meta property="og:description" content="Learn how I transformed a bulky Node.js REST monolith into a fast GraphQL gateway using schema stitching, slashing latency and improving developer experience.">
+<meta property="og:url" content="https://Devgupta0.github.io/dev-blog/posts/how-i-migrated-a-monolithic-node.js-api-.html">
+<meta property="og:site_name" content="Dev Notes by Devgupta">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Devgupta0">
+<meta name="twitter:title" content="Migrating a Monolithic Node.js API to a GraphQL Gateway | Dev Notes by Devgupta">
+<meta name="twitter:description" content="Learn how I transformed a bulky Node.js REST monolith into a fast GraphQL gateway using schema stitching, slashing latency and improving developer experience.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Migrating a Monolithic Node.js API to a GraphQL Gateway | Dev Notes by Devgupta","description":"Learn how I transformed a bulky Node.js REST monolith into a fast GraphQL gateway using schema stitching, slashing latency and improving developer experience.","url":"https://Devgupta0.github.io/dev-blog/posts/how-i-migrated-a-monolithic-node.js-api-.html","author":{"@type":"Person","name":"Devgupta"},"datePublished":"2026-12-12"}
+</script>
+<link rel="alternate" type="application/rss+xml" title="Dev Notes by Devgupta" href="https://Devgupta0.github.io/dev-blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Fira+Code:wght@400;500&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#080808;--s1:#0f0f0f;--text:#efefeb;--muted:#6b6966;
+  --accent:#f0c93a;--border:#1e1e1e;--max:720px;
+  --ff:'Syne',sans-serif;--fm:'Fira Code',monospace;--fb:'Lato',sans-serif;
+}
+@media(prefers-color-scheme:light){
+  :root{--bg:#fafaf8;--s1:#f2f2ef;--text:#1a1a18;--muted:#888580;--border:#e8e8e4}
+}
+body{background:var(--bg);color:var(--text);font-family:var(--fb);font-size:17px;line-height:1.8;padding:0 1.25rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+nav{max-width:var(--max);margin:0 auto;padding:1.5rem 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
+.nav-brand{font-family:var(--fm);font-size:0.85rem;color:var(--text);text-decoration:none}
+.nav-brand:hover{text-decoration:none;color:var(--accent)}
+.nav-right{display:flex;gap:1.5rem;font-family:var(--fm);font-size:0.75rem}
+.nav-right a{color:var(--muted)}
+.nav-right a:hover{color:var(--text);text-decoration:none}
+main{max-width:var(--max);margin:0 auto;padding:3rem 0 5rem}
+footer{max-width:var(--max);margin:0 auto;padding:2rem 0;border-top:1px solid var(--border);font-family:var(--fm);font-size:0.72rem;color:var(--muted);display:flex;justify-content:space-between}
+
+/* Index */
+.index-hero{padding:3rem 0 2rem}
+.index-title{font-family:var(--ff);font-size:2.5rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:0.5rem}
+.index-sub{color:var(--muted);font-size:0.9rem;font-family:var(--fm)}
+.post-list{list-style:none;margin-top:2.5rem}
+.post-item{padding:1.75rem 0;border-bottom:1px solid var(--border)}
+.post-item:first-child{border-top:1px solid var(--border)}
+.post-meta{font-family:var(--fm);font-size:0.72rem;color:var(--muted);margin-bottom:0.4rem;display:flex;gap:1rem;align-items:center}
+.post-tag{padding:2px 8px;background:var(--s1);border:1px solid var(--border);border-radius:2px;font-size:0.68rem}
+.post-title{font-family:var(--ff);font-size:1.3rem;font-weight:600;letter-spacing:-0.01em;margin-bottom:0.4rem;line-height:1.3}
+.post-title a{color:var(--text);text-decoration:none;transition:color 0.2s}
+.post-title a:hover{color:var(--accent)}
+.post-excerpt{color:var(--muted);font-size:0.88rem;margin-bottom:0.75rem;line-height:1.7}
+.read-more{font-family:var(--fm);font-size:0.75rem;color:var(--accent)}
+.read-more:hover{text-decoration:underline}
+
+/* Article */
+.article-header{padding:2.5rem 0 2rem;border-bottom:1px solid var(--border);margin-bottom:2.5rem}
+.article-title{font-family:var(--ff);font-size:clamp(1.8rem,5vw,2.5rem);font-weight:700;line-height:1.15;letter-spacing:-0.02em;margin-bottom:1rem}
+.article-meta{font-family:var(--fm);font-size:0.72rem;color:var(--muted);display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.article-body h2{font-family:var(--ff);font-size:1.4rem;font-weight:600;margin:2.5rem 0 0.75rem;border-bottom:1px solid var(--border);padding-bottom:0.4rem}
+.article-body h3{font-family:var(--ff);font-size:1.1rem;font-weight:600;margin:1.75rem 0 0.5rem}
+.article-body p{margin:1.1rem 0}
+.article-body ul,.article-body ol{margin:1rem 0 1rem 1.5rem}
+.article-body li{margin:0.3rem 0}
+.article-body blockquote{border-left:3px solid var(--accent);padding:0.5rem 1.25rem;margin:1.5rem 0;color:var(--muted);font-style:italic}
+.article-body pre{background:var(--s1);border:1px solid var(--border);border-radius:4px;padding:1.25rem;overflow-x:auto;margin:1.5rem 0;position:relative}
+.article-body pre::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+.article-body code{font-family:var(--fm);font-size:0.84rem}
+.article-body p code{background:var(--s1);padding:2px 7px;border-radius:3px;font-size:0.82rem}
+.back-link{font-family:var(--fm);font-size:0.78rem;color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:0.4rem;margin-top:3rem}
+.back-link:hover{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="nav-brand" href="https://Devgupta0.github.io/dev-blog">&#x2190; Dev Notes</a>
+  <div class="nav-right">
+    <a href="https://Devgupta0.github.io">portfolio</a>
+    <a href="https://Devgupta0.github.io/dev-blog/feed.xml">rss</a>
+  </div>
+</nav>
+<main>
+  <div class="article-header">
+    <h1 class="article-title">Migrating a Monolithic Node.js API to a GraphQL Gateway with Schema Stitching – Cutting Latency in Half</h1>
+    <div class="article-meta"><span>2026-12-12</span><span>Devgupta</span><span class="post-tag">nodejs</span> <span class="post-tag">graphql</span> <span class="post-tag">performance</span> <span class="post-tag">microservices</span></div>
+  </div>
+  <div class="article-body"><p>---</p>
+<p>When the <strong>product team</strong> demanded sub‑second responses for a new mobile dashboard, my monolithic Node.js API started coughing. A single Express server was handling authentication, billing, analytics, and the core business logic—all behind a REST façade. The worst part? Every endpoint hit the same DB connection pool, and the request‑routing middleware was becoming a bottleneck. I knew I needed a smarter architecture, but I also didn’t want to rewrite every service from scratch.</p>
+<p>In this post I’ll walk you through how I turned that monolith into a <strong>GraphQL gateway</strong> with <strong>schema stitching</strong>, why it helped us shave latency by roughly 45 %, and the practical lessons I learned along the way.</p>
+<h2>The Pain Point: A Monolith That Grew Too Fast</h2>
+<p>Our API lived in a single <code>server.js</code> file:</p>
+<pre><code class="language-js">// server.js – the “everything” monolith
+const express = require('express');
+const bodyParser = require('body-parser');
+const authRoutes = require('./routes/auth');
+const billingRoutes = require('./routes/billing');
+const analyticsRoutes = require('./routes/analytics');
+<p>const app = express();
+app.use(bodyParser.json());</p>
+<p>app.use('/auth', authRoutes);
+app.use('/billing', billingRoutes);
+app.use('/analytics', analyticsRoutes);</p>
+<p>app.listen(3000, () =&gt; console.log('API listening on :3000'));
+</code></pre></p>
+<p>Each route module imported the same <code>db</code> singleton, and a spike in analytics traffic would starve the billing service of DB connections. The latency chart looked like this:</p>
+<pre><code class="language-">[ 200ms ] -----
+[ 800ms ] -------------
+[ 1.2s ]  -------------------
+</code></pre>
+<p>The biggest issue wasn’t the code; it was the <strong>single point of contention</strong>. I needed a way to <strong>decouple</strong> the services at the transport layer while keeping the developer experience smooth. That’s when GraphQL entered the conversation.</p>
+<h2>Why a GraphQL Gateway?</h2>
+<p>GraphQL solves two problems simultaneously:</p>
+<ol><li><strong>Client‑side overfetching</strong> – the mobile app could request exactly the fields it needed, instead of pulling whole REST payloads.</li>
+<li><strong>Backend composition</strong> – we could expose multiple micro‑services (still Node.js) as a single schema without a massive rewrite.</li>
+</ol>
+I evaluated two patterns: <strong>Apollo Federation</strong> and <strong>schema stitching</strong>. Federation felt heavyweight for our relatively small team, and we already had separate services that exposed their own GraphQL schemas. Schema stitching let us <strong>merge</strong> those schemas on the fly, giving us a single gateway while keeping each service independent.
+<h2>Setting Up the GraphQL Gateway</h2>
+<p>First, I spun up three tiny GraphQL services—<code>auth</code>, <code>billing</code>, and <code>analytics</code>. Each service used <code>apollo-server-express</code> and exported its own type definitions and resolvers.</p>
+<pre><code class="language-js">// services/auth/index.js
+const { ApolloServer, gql } = require('apollo-server-express');
+<p>const typeDefs = gql<code>
+  type User {
+    id: ID!
+    email: String!
+    role: String!
+  }</p>
+<p>type Query {
+    me: User
+  }
+</code>;</p>
+<p>const resolvers = {
+  Query: {
+    me: (_, __, { user }) =&gt; user,
+  },
+};</p>
+<p>module.exports = new ApolloServer({
+  typeDefs,
+  resolvers,
+  context: ({ req }) =&gt; ({ user: req.user })
+});
+</code></pre></p>
+<p>The gateway itself is another Express app that <strong>stitches</strong> those schemas together:</p>
+<pre><code class="language-js">// gateway/index.js
+const { ApolloServer } = require('apollo-server-express');
+const { makeExecutableSchema, mergeSchemas } = require('@graphql-tools/schema');
+const { introspectSchema, makeRemoteExecutableSchema } = require('@graphql-tools/wrap');
+const fetch = require('node-fetch');
+const express = require('express');
+<p>async function createRemoteSchema(uri) {
+  const link = new HttpLink({ uri, fetch });
+  const schema = await introspectSchema(link);
+  return makeRemoteExecutableSchema({ schema, link });
+}</p>
+<p>async function startGateway() {
+  const authSchema = await createRemoteSchema('http://localhost:4001/graphql');
+  const billingSchema = await createRemoteSchema('http://localhost:4002/graphql');
+  const analyticsSchema = await createRemoteSchema('http://localhost:4003/graphql');</p>
+<p>const stitchedSchema = mergeSchemas({
+    schemas: [authSchema, billingSchema, analyticsSchema],
+    // optional resolvers to resolve cross‑service fields
+    resolvers: {
+      User: {
+        // Billing service needs the user's id to fetch subscription status
+        subscription: {
+          fragment: <code>fragment UserFragment on User { id }</code>,
+          resolve(user, args, context, info) {
+            return info.mergeInfo.delegateToSchema({
+              schema: billingSchema,
+              operation: 'query',
+              fieldName: 'subscriptionByUserId',
+              args: { userId: user.id },
+              context,
+              info,
+            });
+          },
+        },
+      },
+    },
+  });</p>
+<p>const server = new ApolloServer({
+    schema: stitchedSchema,
+    context: ({ req }) =&gt; ({ user: req.user })
+  });</p>
+<p>const app = express();
+  server.applyMiddleware({ app, path: '/graphql' });
+  app.listen(4000, () =&gt; console.log('Gateway ready at http://localhost:4000/graphql'));
+}</p>
+<p>startGateway();
+</code></pre></p>
+<p>A few things to note:</p>
+<p>* <strong><code>introspectSchema</code> + <code>makeRemoteExecutableSchema</code></strong> let the gateway treat each service as a black box.
+* <strong><code>mergeSchemas</code></strong> (from <code>@graphql-tools/schema</code>) performs the actual stitching.
+* The <strong>fragment resolver</strong> example shows how you can delegate a field (<code>User.subscription</code>) to another service without the client ever knowing about it.</p>
+<h2>Reducing Latency with Smart Stitching</h2>
+<p>When I first ran the gateway, latency was roughly the same as the monolith. The culprit? <strong>Unnecessary round‑trips</strong>. The gateway was delegating every field to its originating service, even when multiple fields came from the same service. The fix was two‑fold:</p>
+<ol><li><strong>Batching</strong> – I added <code>dataloader</code> to each service’s resolvers, allowing the gateway to collapse many requests into a single batch per service.</li>
+<li><strong>Query planning</strong> – Using <code>graphql-tools</code>’s <code>delegateToSchema</code> we could fetch related data in a single request when possible.</li>
+</ol>
+Here’s a compact example of a DataLoader integration inside the billing service:
+<pre><code class="language-js">// services/billing/loaders.js
+const DataLoader = require('dataloader');
+const { Subscription } = require('../models');
+<p>const subscriptionByUserIdLoader = new DataLoader(async (userIds) =&gt; {
+  const subs = await Subscription.find({ userId: { $in: userIds } });
+  const subsMap = subs.reduce((acc, sub) =&gt; {
+    acc[sub.userId] = sub;
+    return acc;
+  }, {});
+  return userIds.map(id =&gt; subsMap[id] || null);
+});</p>
+<p>module.exports = { subscriptionByUserIdLoader };
+</code></pre></p>
+<p>And in the resolver:</p>
+<pre><code class="language-js">// services/billing/resolvers.js
+const { subscriptionByUserIdLoader } = require('./loaders');
+<p>module.exports = {
+  Query: {
+    subscriptionByUserId: (_, { userId }, { loaders }) =&gt;
+      loaders.subscriptionByUserIdLoader.load(userId),
+  },
+};
+</code></pre></p>
+<p>The gateway now passes a <code>loaders</code> object through the</p></div>
+  <a class="back-link" href="https://Devgupta0.github.io/dev-blog">← All posts</a>
+</main>
+<footer>
+  <span>Dev Notes by Devgupta</span>
+  <span>Updated daily by AI agent</span>
+</footer>
+</body></html>

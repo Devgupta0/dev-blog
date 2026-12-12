@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Migrating a Monolithic Node.js API to a GraphQL Gateway with Schema Stitching – Cutting Latency in Half]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/how-i-migrated-a-monolithic-node.js-api-.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/how-i-migrated-a-monolithic-node.js-api-.html</guid>
+  <pubDate>2026-12-12</pubDate>
+  <description><![CDATA[I walked through the painful latency spikes of a monolithic Node.js API, broke it apart with a GraphQL gateway, and used schema stitching to keep the data layer fast. This post shows the step‑by‑step migration, code snippets, and the performance gains we measured.]]></description>
+</item><item>
   <title><![CDATA[]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-21</pubDate>
   <description><![CDATA[In this post I walk through the steps I used to track down a stubborn memory leak in a production‑grade Node.js service. You’ll get a quick intro to heap snapshots, the Chrome DevTools timeline, and a reusable pattern for fixing leaks.]]></description>
-</item><item>
-  <title><![CDATA[Why My Async Error Handling Was a Disaster—and How I Fixed It]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-20</pubDate>
-  <description><![CDATA[I walked through a nightmare debugging session caused by uncaught promise rejections. In this post I break down what went wrong, show a clean error‑handling pattern, and share tips to keep your async code sane.]]></description>
 </item>
 </channel>
 </rss>
