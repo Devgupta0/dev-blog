@@ -10,6 +10,12 @@
   <title><![CDATA[]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-15</pubDate>
+  <description><![CDATA[I’m happy to draft a technical dev blog post for you, but I need a bit more detail about the subject you’d like covered. Could you let me know the specific topic (e.g., a programming language feature,]]></description>
+</item><item>
+  <title><![CDATA[]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-13</pubDate>
   <description><![CDATA[I’m ready to put together the post, but I’m missing the topic you’d like me to cover. Could you let me know what subject you’d like the technical dev blog post to focus on? Once I have that, I’ll gene]]></description>
 </item><item>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-23</pubDate>
   <description><![CDATA[Ever gotten a vague requirement or an empty payload and wondered how to protect your code? In this post I walk through the pitfalls of empty input, share defensive patterns, and show real‑world examples that keep your apps robust.]]></description>
-</item><item>
-  <title><![CDATA[Taming the Async/Await Spaghetti: A Real‑World Refactor Story]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-22</pubDate>
-  <description><![CDATA[I share the exact steps I took to transform a chaotic async/await codebase into a readable, maintainable flow. Expect concrete patterns, a live code snippet, and a takeaway you can apply tomorrow.]]></description>
 </item>
 </channel>
 </rss>
