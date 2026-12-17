@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why Empty Strings Aren’t Empty: Handling '' and null in JavaScript]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-17</pubDate>
+  <description><![CDATA[In this post I walk through the quirks of empty strings in JavaScript, show real‑world examples where they bite, and share a handful of utility functions that make handling '' and null painless.]]></description>
+</item><item>
   <title><![CDATA[Why Empty Strings Can Break Your App – And How to Tame Them]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-25</pubDate>
   <description><![CDATA[In this post I walk through a nasty memory‑leak I chased down in a production Node app, share the tools I used, and give a checklist you can apply to your own codebase.]]></description>
-</item><item>
-  <title><![CDATA[How I Tamed a Memory Leak in a Node.js Microservice]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-24</pubDate>
-  <description><![CDATA[In this post I walk through the moment I discovered a memory leak in a production Node.js service, how I profiled the issue, and the concrete changes that finally stopped the heap from ballooning.]]></description>
 </item>
 </channel>
 </rss>
