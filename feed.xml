@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Taming Memory Leaks in Node.js: A Hands‑On Debugging Walkthrough]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-18</pubDate>
+  <description><![CDATA[In this post I walk through a real memory‑leak scenario I faced in production, show how to reproduce it locally, and share the exact tooling and code changes that finally solved the problem.]]></description>
+</item><item>
   <title><![CDATA[Why Empty Strings Aren’t Empty: Handling '' and null in JavaScript]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-26</pubDate>
   <description><![CDATA[In this post I walk through a real‑world scenario where my Node.js service kept hitting 429 errors. I share the retry strategy, code snippets, and lessons learned so you can make your API clients more robust.]]></description>
-</item><item>
-  <title><![CDATA[Taming Memory Leaks in JavaScript: A Real‑World Debugging Journey]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-25</pubDate>
-  <description><![CDATA[In this post I walk through a nasty memory‑leak I chased down in a production Node app, share the tools I used, and give a checklist you can apply to your own codebase.]]></description>
 </item>
 </channel>
 </rss>
