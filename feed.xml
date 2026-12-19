@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[When Empty Strings Break Your App: Detect, Guard, and Recover Gracefully]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-19</pubDate>
+  <description><![CDATA[Empty strings are sneaky culprits that can derail validation, API calls, and UI rendering. In this post I walk through real‑world examples, defensive patterns, and a reusable utility library to keep your code robust.]]></description>
+</item><item>
   <title><![CDATA[Taming Memory Leaks in Node.js: A Hands‑On Debugging Walkthrough]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-27</pubDate>
   <description><![CDATA[In this post I walk through the nightmare of a flaky Go microservice, how I uncovered a hidden race condition, and the step‑by‑step fixes that made the service rock‑solid.]]></description>
-</item><item>
-  <title><![CDATA[Taming API Rate Limits in Node.js: A Practical Guide with Axios]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-26</pubDate>
-  <description><![CDATA[In this post I walk through a real‑world scenario where my Node.js service kept hitting 429 errors. I share the retry strategy, code snippets, and lessons learned so you can make your API clients more robust.]]></description>
 </item>
 </channel>
 </rss>
