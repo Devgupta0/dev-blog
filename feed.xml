@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why Empty Strings Matter: Common Pitfalls and How to Avoid Them]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-21</pubDate>
+  <description><![CDATA[Empty strings look harmless, but they can break validation, APIs, and UI logic. In this post I share the pitfalls I’ve hit, show clean detection patterns, and walk through a real‑world refactor.]]></description>
+</item><item>
   <title><![CDATA[From Callbacks to async/await: Migrating a Legacy Node.js Codebase]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-29</pubDate>
   <description><![CDATA[I walk through a painful debugging session that taught me the power of Docker multi‑stage builds, show a practical Dockerfile example, and share tips to keep your images lean and reproducible.]]></description>
-</item><item>
-  <title><![CDATA[How I Finally Stopped My Node.js App from Leaking Memory (and What You Can Learn)]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-28</pubDate>
-  <description><![CDATA[In this post I walk through the exact process I used to hunt down a stubborn memory leak in a production Node.js service. You’ll get a checklist, useful CLI tools, and a ready‑to‑copy code snippet to protect your own apps.]]></description>
 </item>
 </channel>
 </rss>
