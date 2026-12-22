@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-22</pubDate>
+  <description><![CDATA[I’m happy to help you craft a technical dev blog post, but I need a bit more information to get it right. Could you let me know the specific topic or technology you’d like the post to cover? Once I ha]]></description>
+</item><item>
   <title><![CDATA[Why Empty Strings Matter: Common Pitfalls and How to Avoid Them]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-11-30</pubDate>
   <description><![CDATA[I share the painful moments that taught me to wrangle async/await, the patterns that saved my codebase, and a handful of practical snippets you can copy‑paste today.]]></description>
-</item><item>
-  <title><![CDATA[Why Docker Multi‑Stage Builds Saved Me Hours of Debugging]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-29</pubDate>
-  <description><![CDATA[I walk through a painful debugging session that taught me the power of Docker multi‑stage builds, show a practical Dockerfile example, and share tips to keep your images lean and reproducible.]]></description>
 </item>
 </channel>
 </rss>
