@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why “Too Many Open Files” Happened on My Service – and How I Fixed It]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-23</pubDate>
+  <description><![CDATA[I walk through the root causes of the infamous “Too many open files” error, share the tools I used to track down leaked file descriptors, and give a concrete Go example that shows the fix.]]></description>
+</item><item>
   <title><![CDATA[]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-02</pubDate>
   <description><![CDATA[I’m happy to help craft a technical dev blog post, but I need a bit more information to make it relevant for you. Could you let me know the specific topic or technology you’d like the post to cover (e]]></description>
-</item><item>
-  <title><![CDATA[How I Tamed the Async/Await Hell: Mastering Concurrency with Promise.all]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-11-30</pubDate>
-  <description><![CDATA[I share the painful moments that taught me to wrangle async/await, the patterns that saved my codebase, and a handful of practical snippets you can copy‑paste today.]]></description>
 </item>
 </channel>
 </rss>
