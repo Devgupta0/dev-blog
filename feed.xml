@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-24</pubDate>
+  <description><![CDATA[In this post I walk through the step‑by‑step process of diagnosing a memory leak in a Node.js service, from reproducing the issue to applying a permanent fix. You'll see the tooling I used, the code changes, and the key takeaways to avoid similar pitfalls.]]></description>
+</item><item>
   <title><![CDATA[Why “Too Many Open Files” Happened on My Service – and How I Fixed It]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-03</pubDate>
   <description><![CDATA[In this post I walk through the why and how of graceful shutdown for Node.js services running in Docker. You’ll see signal handling, cleanup patterns, and a ready‑to‑copy code snippet.]]></description>
-</item><item>
-  <title><![CDATA[]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-12-02</pubDate>
-  <description><![CDATA[I’m happy to help craft a technical dev blog post, but I need a bit more information to make it relevant for you. Could you let me know the specific topic or technology you’d like the post to cover (e]]></description>
 </item>
 </channel>
 </rss>
