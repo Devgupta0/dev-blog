@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why My Node.js Async Error Handling Was a Disaster (and How I Fixed It)]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-25</pubDate>
+  <description><![CDATA[I share the nightmare I faced when uncaught async errors took down my service, the step‑by‑step fixes I applied, and practical patterns you can adopt today.]]></description>
+</item><item>
   <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-04</pubDate>
   <description><![CDATA[I share the debugging journey that led me to pinpoint a hidden memory leak in a Node.js microservice, the tools I used, and the patterns that helped me resolve it.]]></description>
-</item><item>
-  <title><![CDATA[Graceful Shutdown of Dockerized Node.js Services: A Practical Guide]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-12-03</pubDate>
-  <description><![CDATA[In this post I walk through the why and how of graceful shutdown for Node.js services running in Docker. You’ll see signal handling, cleanup patterns, and a ready‑to‑copy code snippet.]]></description>
 </item>
 </channel>
 </rss>
