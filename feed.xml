@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[How I Finally Stopped My Node.js App From Eating All the RAM]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-27</pubDate>
+  <description><![CDATA[In this post I walk through how I tracked down a stubborn memory leak in a production‑grade Node.js service. You’ll get a step‑by‑step guide, useful tooling tips, and a reusable checklist for your own debugging sessions.]]></description>
+</item><item>
   <title><![CDATA[Taming Async Race Conditions in JavaScript: A Practical Guide]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-06</pubDate>
   <description><![CDATA[In this post I walk through the steps I took to discover a hidden memory leak in a Node.js service, the tools I used, and the exact code tweaks that finally stopped the ballooning RAM usage.]]></description>
-</item><item>
-  <title><![CDATA[How I Finally Stopped My Node.js Service from Eating All the RAM]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-12-05</pubDate>
-  <description><![CDATA[I’ll walk you through the exact steps I took to track down a memory leak in a Node.js service, from the first warning signs to the final fix, with real code and tooling tips.]]></description>
 </item>
 </channel>
 </rss>
