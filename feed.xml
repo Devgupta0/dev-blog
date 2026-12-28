@@ -7,6 +7,12 @@
   <language>en-us</language>
   <atom:link href="https://Devgupta0.github.io/dev-blog/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+  <title><![CDATA[Why CORS Errors Keep Haunting My Front‑End and How I Finally Fixed Them]]></title>
+  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
+  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
+  <pubDate>2026-12-28</pubDate>
+  <description><![CDATA[In this post I walk through the anatomy of CORS, share a real‑world debugging saga, and give you a step‑by‑step recipe to configure the right headers—so you never see that dreaded ‘No Access‑Control‑Allow‑Origin’ message again.]]></description>
+</item><item>
   <title><![CDATA[How I Finally Stopped My Node.js App From Eating All the RAM]]></title>
   <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
@@ -120,12 +126,6 @@
   <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
   <pubDate>2026-12-07</pubDate>
   <description><![CDATA[Learn how a tiny mistake in async/await logic caused a cascade of bugs, see the debugging process I used, and walk away with a reliable pattern for handling async code.]]></description>
-</item><item>
-  <title><![CDATA[How I Tamed a Sneaky Memory Leak in a Node.js Microservice]]></title>
-  <link>https://Devgupta0.github.io/dev-blog/posts/.html</link>
-  <guid>https://Devgupta0.github.io/dev-blog/posts/.html</guid>
-  <pubDate>2026-12-06</pubDate>
-  <description><![CDATA[In this post I walk through the steps I took to discover a hidden memory leak in a Node.js service, the tools I used, and the exact code tweaks that finally stopped the ballooning RAM usage.]]></description>
 </item>
 </channel>
 </rss>
